@@ -1,0 +1,14 @@
+{
+  "builds": [
+    {
+      "src": "mapping/india_aqi_map.html",
+      "use": "@vercel/static"
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/mapping/india_aqi_map.html"
+    }
+  ]
+}
